@@ -1,4 +1,4 @@
-## Hi there 👋
+## Salut les gars, apprenons-en plus sur GitHub avec le professeur d'informatique 👋
 
 <!--
 **AnjelisHolanda/AnjelisHolanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
